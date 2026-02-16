@@ -1,0 +1,44 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>SoleMate | Premium Footwear</title>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <header>
+        <div class="logo">Sole<span>Mate</span></div>
+        <div class="nav-links">
+            <div class="cart-wrapper" onclick="alert('Cart feature coming soon!')">
+                🛒 Cart
+                <span class="cart-count" id="cart-count">0</span>
+            </div>
+        </div>
+    </header>
+
+    <section class="hero">
+        <div class="hero-content">
+            <h1>Step Into Comfort</h1>
+            <p>Discover the latest collection of premium footwear.</p>
+        </div>
+    </section>
+
+    <section class="filters">
+        <button class="filter-btn active" onclick="filterProducts('all', event)">All</button>
+        <button class="filter-btn" onclick="filterProducts('running', event)">Running</button>
+        <button class="filter-btn" onclick="filterProducts('casual', event)">Casual</button>
+        <button class="filter-btn" onclick="filterProducts('formal', event)">Formal</button>
+    </section>
+
+    <section class="products-container" id="product-grid">
+        </section>
+
+    <footer>
+        <p>&copy; 2024 SoleMate Shoes. All rights reserved.</p>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
